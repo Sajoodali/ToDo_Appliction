@@ -7,9 +7,7 @@ import FilterBtn from "./components/FilterBtn";
 function App() {
   const [todo, setTodo] = useState("");
   const [Filter, setFilter] = useState("All");
-  const [ToDos, setTodos] = useState([
-    { id: Date.now(), title: "Learn React", completed: false },
-  ]);
+  const [ToDos, setTodos] = useState([]);
 
   const handleAdd = useCallback(() => {
     const newTodo = [
